@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ship at Sea // Dev Chaos Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hud">
+      <h1>SEA // CHAOS</h1>
+      <div class="metrics">
+        <span>WPM: <strong id="wpmVal">0</strong></span>
+        <span>STORM: <strong id="stormVal">0%</strong></span>
+        <span>TIDE: <strong id="tideVal">20%</strong></span>
+        <button id="soundBtn" type="button">SOUND: OFF</button>
+      </div>
+    </header>
+
+    <canvas id="scene" width="960" height="460"></canvas>
+
+    <section class="controls">
+      <textarea id="pad" placeholder="Type code here to raise the wind... spam Backspace to call meteors."></textarea>
+      <div class="actions">
+        <button id="commitBtn" type="button">git commit</button>
+        <button id="pushBtn" type="button">git push (SUNRISE)</button>
+        <button id="errBtn" type="button">THROW ERROR</button>
+        <button id="burstBtn" type="button">CHAOS BURST</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
